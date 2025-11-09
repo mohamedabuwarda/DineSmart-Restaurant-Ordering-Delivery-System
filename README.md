@@ -1,7 +1,7 @@
 # 🍽️ DineSmart – Restaurant Ordering Platform
 
 --- 
-## **Developed by Mohamed Abu Warda – Full-Stack Developer 😎**
+## **Developed by Mohammed Abu Warda – Full-Stack Developer 😎**
 
 ---
 
@@ -110,4 +110,4 @@ Password: Admin@2024
 
 ---
 
-## **Developed by Mohamed Abu Warda – Full-Stack Developer 😎**
+## **Developed by Mohammed Abu Warda – Full-Stack Developer 😎**
